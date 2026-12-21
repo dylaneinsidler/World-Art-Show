@@ -3,6 +3,16 @@
 What changed in each version of World Art Show, newest first. Every version has pictures in `screenshots\v<version>-<scene>`:
 after a change, bump `VERSION`, add it here, take a picture of both screens while it's open, and commit.
 
+## 2.18 (December 20, 2026)
+
+Dylan: "all the dec 2 apps........the style of all of those.....the look and feel of those app icons.....please make all
+of my apps have the same style but with a unique icon for all my apps. just like those dec 2 ones."
+
+- **A new Desktop icon in the same style as all your apps:** a framed picture on gold, like the December 2 apps' icons
+  (the app's own colour in a rounded square, with one picture in the middle). The iPad's Home Screen icon has the new
+  look too, once the iPad site is next published. The screens didn't change. Picture: `screenshots\v2.18-icon.jpg`; the
+  icon is drawn by `tools\make-icon.py`.
+
 ## 2.17 (November 15, 2026)
 
 - **DeviantArt's picks are collected at 9:00 again.** Since the clocks went back on November 1, Windows had the daily
